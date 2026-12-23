@@ -511,6 +511,12 @@
     renderArticles()
   }
 
+  // Les articles Supabase s'ouvrent dans article.html?id=… (leur slug n'est pas une page)
+  function articleHref(a) {
+    if (a.slug && /\.html$/.test(a.slug)) return a.slug
+    return 'article.html?id=' + encodeURIComponent(a.id)
+  }
+
   function renderArticles() {
     const grid = document.getElementById('articlesGrid')
     const start = (currentPage - 1) * PER_PAGE
@@ -530,7 +536,7 @@
     grid.innerHTML = page.map((a, i) => {
       const isFeatured = a.featured && i === 0 && currentPage === 1
       return `
-        <div class="article-card ${isFeatured ? 'featured' : ''}" onclick="window.location.href='${a.slug || '#'}'">
+        <div class="article-card ${isFeatured ? 'featured' : ''}" onclick="window.location.href='${articleHref(a)}'">
           <div class="art-cat">${CAT_EMOJI[a.category] || ''} ${esc(a.category)}</div>
           <div class="art-title">${esc(a.title)}</div>
           ${a.deck ? `<div class="art-desc">${esc(a.deck)}</div>` : ''}
