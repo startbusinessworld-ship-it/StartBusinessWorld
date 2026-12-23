@@ -58,5 +58,3 @@ La partie générée à Hong Kong peut être imposée, à 8,25 % puis 16,5 %. Le
 Pour créer ta société à Hong Kong à distance, en français, Start Business World travaille avec **Luminos Corp**, notre cabinet partenaire. Création, adresse officielle, secrétaire légal et accompagnement : [découvre l'offre Hong Kong de Luminos](https://www.luminoscorp.com/fr/hong-kong) ou [consulte directement les tarifs](https://www.luminoscorp.com/fr/pricing).
 
 *Transparence : Luminos Corp est le cabinet partenaire de Start Business World. Cet article est informatif et ne remplace pas un conseil fiscal personnalisé adapté à ta situation.*
-
-👉 **Club Start Business World** : la formation Hong Kong complète, les autres formations, les outils et une communauté d'entrepreneurs. [Découvrir le Club](https://www.startbusinessworld.com/club.html)
